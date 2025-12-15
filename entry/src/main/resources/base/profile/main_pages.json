@@ -1,0 +1,28 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/login/CountryRegion",
+    "pages/login/Login",
+    "pages/login/Register",
+    "pages/login/ForgotPassword",
+    "pages/search/SearchPage",
+    "pages/search/SearchShowPage",
+    "pages/product/ProductDetail",
+    "pages/order/OrderConfirm",
+    "pages/order/AddressEdit",
+    "pages/order/AddressList",
+    "pages/order/Payment",
+    "pages/order/OrderList",
+    "pages/order/PendingPayment",
+    "pages/order/PendingDelivery",
+    "pages/order/PendingReview",
+    "pages/service/ServicePage",
+    "pages/user/PointsPage",
+    "pages/user/CouponPage",
+    "pages/user/ShoppingCodePage",
+    "pages/user/SettingsPage",
+    "pages/user/CustomerServicePage",
+    "pages/category/BrandCategory",
+    "pages/category/CategoryProductList"
+  ]
+}
